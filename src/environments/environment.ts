@@ -1,3 +1,1 @@
-export const environment = {
-  apiUrl: 'https://rentals-backend-d9wc://'
-};
+export const environment = { apiUrl: "https://onrender.com" };
